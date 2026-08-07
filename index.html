@@ -3,441 +3,461 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Artificial Intelligencer — Rajat Sharma | AI Engineer</title>
+    <title>Rajat Sharma — AI Engineer</title>
     <meta
       name="description"
-      content="Rajat Sharma — AI Engineer & Software Developer. A vintage broadsheet chronicle of agentic systems, RAG pipelines and enterprise GenAI."
+      content="Rajat Sharma — AI Engineer building agentic systems, RAG pipelines and voice AI for the enterprise."
     />
     <link
       rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗞️</text></svg>"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⬢</text></svg>"
     />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Special+Elite&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- ══ MARKET WIRE TICKER ══ -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span
-          >MARKET WIRE: GENAI ENGINEER — FASTEST-GROWING ROLE OF 2026 ▲
-          &nbsp;·&nbsp; RAG &amp; AGENTIC APPARATUS IN FIERCE DEMAND ▲
-          &nbsp;·&nbsp; VOICE AI ENTERS THE CLINIC ▲ &nbsp;·&nbsp; THIS
-          CANDIDATE: OPEN TO AI ENGINEER ROLES, INDIA &amp; REMOTE ▲
-          &nbsp;·&nbsp;</span
+    <!-- Ambient layers -->
+    <div class="bg-grad" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <canvas id="neural" aria-hidden="true"></canvas>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- ══ MOBILE TOPBAR ══ -->
+    <header class="topbar">
+      <span class="tb-logo">RS<span class="blink">_</span></span>
+      <nav class="tb-nav">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Work</a>
+        <a href="#experience">Exp</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ══ DESKTOP SIDE RAIL ══ -->
+    <aside class="rail" aria-label="Section navigation">
+      <a href="#hero" class="rail-logo">RS</a>
+      <nav class="rail-nav">
+        <a href="#about" data-spy="about"
+          ><span class="r-dot"></span><span class="r-label">About</span></a
         >
-        <span
-          >MARKET WIRE: GENAI ENGINEER — FASTEST-GROWING ROLE OF 2026 ▲
-          &nbsp;·&nbsp; RAG &amp; AGENTIC APPARATUS IN FIERCE DEMAND ▲
-          &nbsp;·&nbsp; VOICE AI ENTERS THE CLINIC ▲ &nbsp;·&nbsp; THIS
-          CANDIDATE: OPEN TO AI ENGINEER ROLES, INDIA &amp; REMOTE ▲
-          &nbsp;·&nbsp;</span
+        <a href="#skills" data-spy="skills"
+          ><span class="r-dot"></span><span class="r-label">Skills</span></a
         >
-      </div>
-    </div>
+        <a href="#projects" data-spy="projects"
+          ><span class="r-dot"></span><span class="r-label">Work</span></a
+        >
+        <a href="#experience" data-spy="experience"
+          ><span class="r-dot"></span><span class="r-label">Experience</span></a
+        >
+        <a href="#contact" data-spy="contact"
+          ><span class="r-dot"></span><span class="r-label">Contact</span></a
+        >
+      </nav>
+      <div class="rail-status"><span class="pulse"></span>ONLINE</div>
+    </aside>
 
-    <!-- ══ STICKY EDITION NAV ══ -->
-    <nav class="edition-nav">
-      <a href="#front">Front Page</a><span>·</span>
-      <a href="#technology">Machinery Index</a><span>·</span>
-      <a href="#reports">Field Reports</a><span>·</span>
-      <a href="#record">Service Record</a><span>·</span>
-      <a href="#correspondence">Telegraph Office</a>
-    </nav>
-
-    <div class="paper">
-      <!-- ══ MASTHEAD ══ -->
-      <header class="masthead" id="front">
-        <div class="mast-top">
-          <span id="mastVol">Vol. XXVI</span>
-          <span id="mastDate">Friday, 7 August 2026</span>
-          <span>Price: One Curious Mind</span>
+    <main>
+      <!-- ══ HERO ══ -->
+      <section class="hero" id="hero">
+        <div class="hero-badge reveal">
+          <span class="pulse"></span> OPEN TO AI ENGINEER ROLES · INDIA &amp;
+          REMOTE
         </div>
-        <h1 class="mast-title">The Artificial Intelligencer</h1>
-        <div class="mast-sub">
-          ❦ &nbsp;A Daily Chronicle of Machine Intelligence, Agentic Systems
-          &amp; Software Craft — Printed in New Delhi&nbsp; ❦
+
+        <h1 class="reveal d1">RAJAT SHARMA<span class="grad">.</span></h1>
+
+        <div class="hero-type reveal d2">
+          <span class="muted">I build&nbsp;</span
+          ><span id="typed" class="grad-text"></span><span class="caret"></span>
         </div>
-      </header>
 
-      <!-- ══ FRONT PAGE ══ -->
-      <section class="front-grid">
-        <!-- LEAD STORY -->
-        <article class="lead reveal">
-          <h2 class="headline">
-            Engineer Deploys Thinking Machines; Manual Paperwork Plummets 80%
-          </h2>
-          <p class="deck">
-            Rajat Sharma — software developer turned AI engineer — brings
-            autonomous agents, retrieval-augmented intelligence and voice
-            systems to the Indian enterprise.
-          </p>
-          <p class="byline">By Our Technology Correspondent · New Delhi</p>
+        <p class="hero-sub reveal d3">
+          AI Engineer &amp; Software Developer shipping <b>agentic systems</b>,
+          <b>RAG pipelines</b> and <b>voice AI</b> to production. MCA · 9.0 CGPA
+          · New Delhi.
+        </p>
 
-          <div class="lead-body">
-            <div class="col">
-              <p>
-                <span class="dropcap">N</span>EW DELHI — In a development that
-                has drawn the attention of hiring managers across the republic,
-                Mr. Rajat Sharma has spent the past two years teaching machines
-                to read, speak and remember. Currently serving as Software
-                Developer in the AI Engineering division at LCNC, Mr. Sharma
-                orchestrates autonomous agents that file paperwork, query
-                databases and attend to customers — all before the morning chai
-                grows cold.
-              </p>
-              <p>
-                He holds a Master of Computer Applications from BVICAM, New
-                Delhi (CGPA 9.0), and has declared his intention to pursue
-                senior AI Engineer and GenAI Architect roles. His specialities,
-                per this paper's investigation, include retrieval-augmented
-                generation, multi-agent orchestration via the Model Context
-                Protocol, and the construction of sturdy, scalable backends.
-              </p>
+        <div class="hero-cta reveal d4">
+          <a href="#projects" class="btn primary magnetic"
+            >View My Work <span class="arr">↗</span></a
+          >
+          <a href="mailto:rajat.sharma.swe@gmail.com" class="btn ghost magnetic"
+            >Hire Me</a
+          >
+        </div>
+
+        <div class="hero-stats reveal d5">
+          <div class="stat">
+            <span class="num" data-target="80" data-suffix="%">0%</span>
+            <p>Manual work reduced</p>
+          </div>
+          <div class="stat">
+            <span class="num" data-target="3" data-suffix="+">0</span>
+            <p>AI systems in production</p>
+          </div>
+          <div class="stat">
+            <span class="num" data-target="9.0" data-decimals="1">0</span>
+            <p>MCA CGPA</p>
+          </div>
+          <div class="stat">
+            <span class="num" data-target="2" data-suffix="+ yrs">0</span>
+            <p>Shipping AI full-time</p>
+          </div>
+        </div>
+
+        <div class="scroll-hint" aria-hidden="true">
+          SCROLL<span class="s-line"></span>
+        </div>
+      </section>
+
+      <!-- ══ 01 ABOUT ══ -->
+      <section class="section" id="about">
+        <div class="sec-head reveal">
+          <span class="sec-num">01</span>
+          <h2>About</h2>
+          <div class="sec-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="big">
+              I'm a software developer who went all-in on AI engineering.
+            </p>
+            <p>
+              I don't build demo chatbots. I ship systems that run real business
+              workflows — autonomous agents that file tasks and open PRs, RAG
+              pipelines that read medical and legal documents with 80% less
+              human effort, and voice agents that remember every patient.
+            </p>
+            <p>
+              My edge:
+              <b className="grad-text"
+                >strong backend engineering + applied AI</b
+              >. I know how to make LLMs reliable, secure and cheap enough for
+              Indian enterprise scale.
+            </p>
+            <div class="about-tags">
+              <span>#Agentic-AI</span><span>#RAG</span><span>#GenAI</span
+              ><span>#Backend</span><span>#MCP</span>
             </div>
-            <div class="col">
-              <p>
-                Colleagues describe a developer who ships to production with
-                unusual reliability. “The agents simply work,” said one
-                stakeholder, who requested anonymity. “Manual review of
-                documents is down four-fifths, and the voice assistants remember
-                every patient.”
-              </p>
-              <blockquote class="pullquote">
-                “An AI system is only as good as the workflow it disappears
-                into.”
-              </blockquote>
-              <p>
-                Readers are advised to inspect the Field Reports overleaf,
-                examine the Machinery Index, and send their wires to the
-                Telegraph Office at the foot of this edition.
-              </p>
+          </div>
+
+          <div class="term-card reveal d2" aria-hidden="true">
+            <div class="term-bar">
+              <span class="dot red"></span><span class="dot yellow"></span
+              ><span class="dot green"></span
+              ><span class="term-title">profile.json</span>
             </div>
+            <pre class="term-body"><code>{
+  <span class="k">"name"</span>: <span class="s">"Rajat Sharma"</span>,
+  <span class="k">"role"</span>: <span class="s">"AI Engineer"</span>,
+  <span class="k">"location"</span>: <span class="s">"New Delhi, IN"</span>,
+  <span class="k">"education"</span>: <span class="s">"MCA · 9.0 CGPA"</span>,
+  <span class="k">"focus"</span>: [
+    <span class="s">"Agentic Systems"</span>,
+    <span class="s">"RAG Pipelines"</span>,
+    <span class="s">"Voice AI"</span>
+  ],
+  <span class="k">"status"</span>: <span class="g">"OPEN_TO_WORK"</span>
+}<span class="caret"></span></code></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══ 02 SKILLS ══ -->
+      <section class="section" id="skills">
+        <div class="sec-head reveal">
+          <span class="sec-num">02</span>
+          <h2>Skills</h2>
+          <div class="sec-line"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glow-card reveal">
+            <div class="sk-head">
+              <span class="sk-icon">🧠</span>
+              <h3>GenAI &amp; Agentic Systems</h3>
+            </div>
+            <div class="bars">
+              <div class="bar-row">
+                <span>LangChain / LlamaIndex</span><span class="pct">92%</span>
+              </div>
+              <div class="bar"><i data-level="92"></i></div>
+              <div class="bar-row">
+                <span>RAG Pipelines</span><span class="pct">90%</span>
+              </div>
+              <div class="bar"><i data-level="90"></i></div>
+              <div class="bar-row">
+                <span>Multi-Agent Orchestration</span
+                ><span class="pct">88%</span>
+              </div>
+              <div class="bar"><i data-level="88"></i></div>
+              <div class="bar-row">
+                <span>Prompt Engineering</span><span class="pct">94%</span>
+              </div>
+              <div class="bar"><i data-level="94"></i></div>
+            </div>
+          </div>
+
+          <div class="skill-card glow-card reveal d1">
+            <div class="sk-head">
+              <span class="sk-icon">⚙️</span>
+              <h3>Backend &amp; Cloud</h3>
+            </div>
+            <div class="bars">
+              <div class="bar-row">
+                <span>Python</span><span class="pct">92%</span>
+              </div>
+              <div class="bar"><i data-level="92"></i></div>
+              <div class="bar-row">
+                <span>Node.js / FastAPI</span><span class="pct">88%</span>
+              </div>
+              <div class="bar"><i data-level="88"></i></div>
+              <div class="bar-row">
+                <span>Docker / AWS / GCP</span><span class="pct">80%</span>
+              </div>
+              <div class="bar"><i data-level="80"></i></div>
+              <div class="bar-row">
+                <span>MCP Servers</span><span class="pct">85%</span>
+              </div>
+              <div class="bar"><i data-level="85"></i></div>
+            </div>
+          </div>
+
+          <div class="skill-card glow-card reveal d2">
+            <div class="sk-head">
+              <span class="sk-icon">🗄️</span>
+              <h3>Vector DBs &amp; Integrations</h3>
+            </div>
+            <div class="chips">
+              <span>Pinecone</span><span>Qdrant</span><span>PostgreSQL</span>
+              <span>OpenAI</span><span>Gemini</span><span>Deepgram</span>
+              <span>GoHighLevel</span><span>DocuSign</span
+              ><span>WebSockets</span>
+              <span>Chrome APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-card wide glow-card reveal d3">
+            <span class="also">ALSO FLUENT →</span>
+            <div class="chips">
+              <span>Git / CI-CD</span><span>TypeScript</span
+              ><span>REST APIs</span><span>RBAC</span> <span>LLM Evals</span
+              ><span>Agile</span><span>Cost-Optimised Inference</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══ 03 PROJECTS ══ -->
+      <section class="section" id="projects">
+        <div class="sec-head reveal">
+          <span class="sec-num">03</span>
+          <h2>Featured Work</h2>
+          <div class="sec-line"></div>
+        </div>
+
+        <!-- Featured: with live agent log -->
+        <article class="proj featured tilt glow-card reveal">
+          <div class="proj-info">
+            <div class="proj-top">
+              <span class="live"><span class="pulse"></span>LIVE</span
+              ><span class="proj-year">2024 — Present</span>
+            </div>
+            <h3>Voxing.ai — Autonomous Agent Platform</h3>
+            <p>
+              Multi-agent orchestration via <b>MCP servers</b>. Autonomous
+              agents take voice or text commands and execute real work —
+              creating Asana tasks, opening GitHub PRs, running terminal
+              commands — through a secure Chrome extension bridge.
+            </p>
+            <div class="chips sm">
+              <span>Node.js</span><span>MCP</span><span>OpenAI</span
+              ><span>Gemini</span><span>Deepgram</span>
+            </div>
+            <a
+              class="proj-link"
+              href="https://voxing.ai"
+              target="_blank"
+              rel="noopener"
+              >Visit voxing.ai <span class="arr">↗</span></a
+            >
+          </div>
+          <div class="agent-log" id="agentLog" aria-hidden="true">
+            <div class="term-bar">
+              <span class="dot red"></span><span class="dot yellow"></span
+              ><span class="dot green"></span
+              ><span class="term-title">agents --live</span>
+            </div>
+            <div class="log-body"></div>
           </div>
         </article>
 
-        <!-- SIDEBAR -->
-        <aside class="sidebar">
-          <div class="stain" aria-hidden="true"></div>
-
-          <figure class="portrait reveal">
-            <div class="ph">
-              <img src="arise.png" alt="Portrait of Rajat Sharma" />
+        <div class="proj-grid">
+          <article class="proj tilt glow-card reveal">
+            <div class="proj-top">
+              <span class="live"><span class="pulse"></span>LIVE</span
+              ><span class="proj-year">Enterprise</span>
             </div>
-            <figcaption>
-              MR. R. SHARMA, photographed at his terminal shortly before
-              deployment. <em>(Halftone reproduction.)</em>
-            </figcaption>
-          </figure>
-
-          <div class="side-box reveal">
-            <h3>In This Edition</h3>
-            <ul class="toc">
-              <li>
-                <a href="#technology">The Machinery Index</a><span>A2</span>
-              </li>
-              <li><a href="#reports">Field Reports</a><span>A3</span></li>
-              <li><a href="#record">Service Record</a><span>A4</span></li>
-              <li>
-                <a href="#correspondence">The Telegraph Office</a
-                ><span>A5</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="side-box reveal">
-            <h3>Market Wire</h3>
-            <ul class="wire">
-              <li>
-                GenAI Engineer — №1 fastest-growing title <b class="up">▲</b>
-              </li>
-              <li>
-                RAG &amp; agentic systems — most-requested apparatus
-                <b class="up">▲</b>
-              </li>
-              <li>
-                Voice AI &amp; document intelligence — surging
-                <b class="up">▲</b>
-              </li>
-              <li>Candidate's fatigue — 0/100 (well-rested) <b>—</b></li>
-            </ul>
-          </div>
-
-          <div class="side-box classified reveal">
-            <span class="stamp">Open to Work</span>
-            <h3>Situations Wanted</h3>
+            <h3>Agentic RAG — Document Intelligence</h3>
             <p>
-              AI ENGINEER / GENAI ARCHITECT — Experienced developer (MCA, 9.0
-              CGPA) seeks challenging role within Indian or remote enterprise.
-              Agentic systems, RAG, voice AI, sturdy backends. References
-              available. Apply within at the Telegraph Office below.
+              RAG pipeline wired into GoHighLevel CRM. OCR + multi-model routing
+              extracts metadata from medical &amp; legal documents.
             </p>
-          </div>
-        </aside>
-      </section>
-
-      <!-- ══ A2 · MACHINERY INDEX (SKILLS) ══ -->
-      <section id="technology">
-        <div class="section-head">
-          <span>Page A2</span>
-          <h2>The Machinery Index</h2>
-          <span>Technology &amp; Apparatus</span>
-        </div>
-
-        <div class="ads-grid">
-          <div class="ad reveal">
-            <h3>Wonderful New Apparatus — GenAI &amp; Agentic Frameworks</h3>
-            <div class="orn">✦ ✦ ✦</div>
-            <div class="chips">
-              <span>LangChain</span><span>LlamaIndex</span
-              ><span>Multi-Agent Orchestration</span> <span>RAG Pipelines</span
-              ><span>PyTorch</span><span>HuggingFace</span>
+            <div class="metric">
+              <span class="grad-text">80% less</span> manual review
             </div>
-            <p class="ad-note">
-              Guaranteed to reason over your data without complaint. Prompt
-              engineering a speciality.
-            </p>
-          </div>
-
-          <div class="ad reveal">
-            <h3>Sturdy Backend &amp; Cloud Machinery</h3>
-            <div class="orn">✦ ✦ ✦</div>
-            <div class="chips">
-              <span>Python</span><span>Node.js</span><span>FastAPI</span>
-              <span>Docker</span><span>AWS / GCP</span><span>MCP Servers</span>
+            <div class="chips sm">
+              <span>LangChain</span><span>Vector DB</span><span>OCR</span>
             </div>
-            <p class="ad-note">
-              Built to run day and night without fatigue. Secure by
-              construction, RBAC seals included.
-            </p>
-          </div>
-
-          <div class="ad reveal">
-            <h3>Vector Indexes &amp; Fine Integrations</h3>
-            <div class="orn">✦ ✦ ✦</div>
-            <div class="chips">
-              <span>Pinecone</span><span>Qdrant</span><span>PostgreSQL</span>
-              <span>GoHighLevel API</span><span>OpenAI / Gemini</span
-              ><span>Deepgram</span>
-            </div>
-            <p class="ad-note">
-              Semantic recall of astonishing fidelity. CRM, DocuSign &amp;
-              payment instruments fitted.
-            </p>
-          </div>
-
-          <div class="ad ad-small reveal">
-            <p>
-              <strong>ALSO CONVERSANT:</strong> Git &amp; CI/CD · REST &amp;
-              WebSockets · Chrome Extension APIs · Agile Sprints · Evaluation
-              Harnesses · Cost-Optimised Inference for Indian Scale.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- ══ A3 · FIELD REPORTS (PROJECTS) ══ -->
-      <section id="reports">
-        <div class="section-head">
-          <span>Page A3</span>
-          <h2>Field Reports</h2>
-          <span>Dispatches from Production</span>
-        </div>
-
-        <div class="reports-grid">
-          <article class="reveal">
-            <h3>
-              Autonomous Agents Handed Keys to the Browser; Voxing Platform
-              Ships
-            </h3>
-            <p class="dateline">FILED UNDER: PRODUCTION · 2024—PRESENT</p>
-            <p>
-              The Voxing.ai platform places MCP servers at the helm of
-              autonomous agents, which now issue commands to Asana, GitHub and
-              local terminals by voice or text. A secure Chrome extension
-              carries the correspondence between client and server. Result: a
-              full-fledged workforce of software, on call at all hours.
-            </p>
-            <p class="tags">Node.js · MCP · OpenAI · Gemini · Deepgram</p>
-            <a href="https://voxing.ai" target="_blank"
-              >Read the full dispatch →</a
-            >
           </article>
 
-          <article class="reveal">
-            <h3>
-              Paperwork Crisis Averted: Machines Now Read 80 Per Cent Faster
-              Than Clerks
-            </h3>
-            <p class="dateline">FILED UNDER: ENTERPRISE · LCNC</p>
+          <article class="proj tilt glow-card reveal d1">
+            <div class="proj-top">
+              <span class="live"><span class="pulse"></span>LIVE</span
+              ><span class="proj-year">Healthcare</span>
+            </div>
+            <h3>Context-Aware Voice AI</h3>
             <p>
-              An agentic RAG pipeline, wired into the GoHighLevel CRM, now
-              extracts metadata from medical and legal documents with OCR and
-              multi-model routing. Manual review overhead has fallen by
-              four-fifths; clinical staff are reported to be “delighted, and
-              somewhat relieved.”
+              Low-latency voice agents with persistent vector memory conduct
+              patient consultations, switching context mid-sentence with
+              RBAC-protected PII.
             </p>
-            <p class="tags">LangChain · Vector DB · OCR · CRM Integration</p>
-          </article>
-
-          <article class="reveal">
-            <h3>
-              Patients Consult Voices That Remember; Memory Persists Across
-              Sessions
-            </h3>
-            <p class="dateline">FILED UNDER: HEALTHCARE TECH</p>
-            <p>
-              Low-latency voice agents equipped with persistent vector memory
-              now conduct patient consultations, switching context mid-sentence
-              and guarding personal data with RBAC seals. DocuSign and
-              ImaginePay instruments were likewise fitted into the DrapCode
-              platform.
-            </p>
-            <p class="tags">Deepgram · Realtime API · Pinecone · WebSockets</p>
+            <div class="metric">
+              <span class="grad-text">&lt; 1s</span> voice latency
+            </div>
+            <div class="chips sm">
+              <span>Deepgram</span><span>Realtime API</span
+              ><span>Pinecone</span>
+            </div>
           </article>
         </div>
       </section>
 
-      <!-- ══ A4 · SERVICE RECORD (EXPERIENCE) ══ -->
-      <section id="record">
-        <div class="section-head">
-          <span>Page A4</span>
-          <h2>Service Record</h2>
-          <span>Credentials &amp; Appointments</span>
+      <!-- ══ 04 EXPERIENCE ══ -->
+      <section class="section" id="experience">
+        <div class="sec-head reveal">
+          <span class="sec-num">04</span>
+          <h2>Experience</h2>
+          <div class="sec-line"></div>
         </div>
 
-        <div class="ledger reveal">
-          <div class="entry">
-            <div class="entry-head">
-              <span
-                >ENTRY № 001 — LCNC PLATFORM · SOFTWARE DEVELOPER (AI
-                ENGINEERING)</span
-              >
-              <span class="entry-date">JAN 2024 — PRESENT</span>
+        <div class="timeline">
+          <div class="tl-entry reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card glow-card">
+              <div class="tl-head">
+                <h3>Software Developer — AI Engineering</h3>
+                <span class="tl-date">Jan 2024 — Present</span>
+              </div>
+              <div class="tl-co">LCNC Platform · Enterprise Solutions</div>
+              <ul>
+                <li>
+                  Integrated GenAI into the core no-code platform, bridging LLMs
+                  to enterprise workflows.
+                </li>
+                <li>
+                  Built secure Node.js backends &amp; MCP servers orchestrating
+                  autonomous agents.
+                </li>
+                <li>
+                  Cut manual document review <b>80%</b> via CRM-integrated RAG +
+                  OCR.
+                </li>
+                <li>
+                  Shipped voice agents with persistent memory; integrated
+                  DocuSign &amp; ImaginePay.
+                </li>
+              </ul>
             </div>
-            <span class="stamp">In Service</span>
-            <ul>
-              <li>
-                Integrated generative AI into core no-code platform; bridged
-                LLMs to enterprise workflows.
-              </li>
-              <li>
-                Built secure Node.js backends &amp; MCP servers orchestrating
-                autonomous agents.
-              </li>
-              <li>
-                Cut manual document review 80% via CRM-integrated RAG + OCR.
-              </li>
-              <li>
-                Deployed voice agents with persistent memory; integrated
-                DocuSign &amp; ImaginePay.
-              </li>
-            </ul>
           </div>
 
-          <div class="entry">
-            <div class="entry-head">
-              <span
-                >ENTRY № 002 — BVICAM, NEW DELHI · MASTER OF COMPUTER
-                APPLICATIONS</span
-              >
-              <span class="entry-date">2022 — 2024</span>
+          <div class="tl-entry reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card glow-card">
+              <div class="tl-head">
+                <h3>Master of Computer Applications</h3>
+                <span class="tl-date">2022 — 2024</span>
+              </div>
+              <div class="tl-co">BVICAM, New Delhi · GGSIPU</div>
+              <ul>
+                <li>Graduated with distinction — <b>9.0 / 10 CGPA</b>.</li>
+                <li>
+                  Capstone: optimising vector-search latency for
+                  high-dimensional embeddings.
+                </li>
+              </ul>
             </div>
-            <span class="stamp">CGPA 9.0</span>
-            <ul>
-              <li>
-                Graduated with distinction; distributed systems, data
-                structures, ML algorithms.
-              </li>
-              <li>
-                Capstone: optimising vector-search latency for high-dimensional
-                embeddings.
-              </li>
-            </ul>
-          </div>
-
-          <div class="entry">
-            <div class="entry-head">
-              <span>ENTRY № 003 — CONTINUING STUDIES · SELF-DIRECTED</span>
-              <span class="entry-date">ONGOING</span>
-            </div>
-            <span class="stamp">Verified</span>
-            <ul>
-              <li>
-                Fine-tuning open models, evaluation harnesses, MLOps &amp;
-                cost-optimised inference.
-              </li>
-            </ul>
           </div>
         </div>
       </section>
 
-      <!-- ══ A5 · TELEGRAPH OFFICE (CONTACT) ══ -->
-      <section id="correspondence">
-        <div class="section-head">
-          <span>Page A5</span>
-          <h2>The Telegraph Office</h2>
-          <span>Correspondence &amp; Wires</span>
+      <!-- ══ 05 CONTACT ══ -->
+      <section class="section" id="contact">
+        <div class="sec-head reveal">
+          <span class="sec-num">05</span>
+          <h2>Contact</h2>
+          <div class="sec-line"></div>
         </div>
 
-        <div class="telegrams">
-          <div class="telegram reveal">
-            <div class="tg-head">TELEGRAM — URGENT</div>
-            <p>
-              HIRING MANAGER STOP SEND PARTICULARS OF YOUR AI ENGINEER OPENING
-              TO RAJAT.SHARMA.SWE@GMAIL.COM STOP REPLIES ANSWERED SAME DAY STOP
-            </p>
-            <a class="tg-btn" href="mailto:rajat.sharma.swe@gmail.com"
-              >Send a Wire</a
-            >
-          </div>
+        <div class="contact-wrap">
+          <h3 class="contact-big reveal">
+            Let's build <span class="grad-text">intelligent systems</span
+            ><br />together.
+          </h3>
+          <a
+            href="mailto:rajat.sharma.swe@gmail.com"
+            class="btn primary xl magnetic reveal d1"
+          >
+            rajat.sharma.swe@gmail.com <span class="arr">↗</span>
+          </a>
 
-          <div class="telegram reveal">
-            <div class="tg-head">PROFESSIONAL REGISTRY</div>
-            <p>
-              THE CANDIDATE'S CREDENTIALS ARE LODGED WITH THE LINKEDIN REGISTRY
-              STOP RECOMMENDATIONS AND SERVICE HISTORY AVAILABLE TO ALL
-              ENQUIRERS STOP
-            </p>
+          <div class="contact-grid">
             <a
-              class="tg-btn"
+              class="c-card glow-card reveal"
               href="https://linkedin.com/in/rajat-sharma-swe"
               target="_blank"
-              >Inspect the File</a
+              rel="noopener"
             >
-          </div>
-
-          <div class="telegram reveal">
-            <div class="tg-head">CODE ARCHIVE</div>
-            <p>
-              THE MACHINERY ITSELF OPEN FOR INSPECTION BY ANY CURIOUS PARTY STOP
-              REPOSITORIES MAINTAINED WITH CARE STOP
-            </p>
-            <a class="tg-btn" href="https://github.com/" target="_blank"
-              >View the Machinery</a
+              <span class="c-label">in / LinkedIn</span
+              ><span class="c-val">rajat-sharma-swe</span>
+            </a>
+            <a
+              class="c-card glow-card reveal d1"
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener"
             >
+              <span class="c-label">&gt;_ / GitHub</span
+              ><span class="c-val">code archive</span>
+            </a>
+            <a
+              class="c-card glow-card reveal d2"
+              href="https://voxing.ai"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="c-label">◉ / Product</span
+              ><span class="c-val">voxing.ai</span>
+            </a>
           </div>
         </div>
       </section>
+    </main>
 
-      <!-- ══ COLOPHON ══ -->
-      <footer class="colophon">
-        <p>
-          Set in Playfair Display, EB Garamond &amp; Special Elite · Printed on
-          100% recycled pixels · No agents were harmed in the printing of this
-          edition.
-        </p>
-        <p>© MMXXVI The Artificial Intelligencer · Rajat Sharma · New Delhi</p>
-      </footer>
-    </div>
+    <footer class="footer">
+      <p>
+        © 2026 Rajat Sharma · AI Engineer · Built with vanilla JS &amp; a neural
+        canvas
+      </p>
+    </footer>
 
-    <script src="script.js" defer></script>
+    <script src="script.js"></script>
   </body>
 </html>
